@@ -8,7 +8,7 @@ I.e. it must be the name of the request parameter, followed by and equal sign, f
 
 For an example, consider the following URL:
 
-https://example.com/webapps/blackboard/execute/blogTopicList?mode=read&course_id=_2492_1&type=blogs
+`https://example.com/webapps/blackboard/execute/blogTopicList?mode=read&course_id=_2492_1&type=blogs`
 
 Restriction injection to only those requests related to blogs:
 
