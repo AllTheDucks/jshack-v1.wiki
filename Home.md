@@ -17,6 +17,7 @@ Javascript Hacks for Blackboard (a.k.a JS Hacks) is a building block which allow
 * [[Hide content collection for students|Hide-content-collection-for-students-Package]]
 * [[HTML5 Uploader|HTML5-Uploader-Package]]
 * [[Strip DIVs from discussion posts|Strip-DIVs-from-discussion-posts-Package]]
+* [[Preventing multiple clicks on Collaborate recordings conversion link|Preventing-multiple-clicks-on-Collaborate-recordings-conversion-link-Package]
 
 # Package Development
 * [[Injected Content|Injected-Content]]
