@@ -8,10 +8,12 @@ The interface defines two methods:
 
 ## public String getKey()
 The string this method returns determines where the content gets injected. Valid keys at the time of writing are:
-* `tag.editModeViewToggle.start` - Injects just before the edit mode button on learning systems pages.
-* `tag.learningSystemPage.start` - Injects just before the content on learning systems pages.
+* `tag.editModeViewToggle.start` - injects just before the edit mode button on learning systems pages.
+* `tag.learningSystemPage.start` - injects just before the content on learning systems pages.
 * `jsp.topFrame.start` - injects into the top frame in the frameset (with the tabs)
 * `jsp.frameset.start` - injects into page containing the primary Blackboard iframes.
+* `tags.globalNavPage.start` - injects into any page that has the global navigation controls.
+* `tag.course.breadcrumb.control` - injects before the page breadcrumbs.
 
 ## public String getContent()
 This is the string that will be injected directly into the source of the page.
