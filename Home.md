@@ -16,10 +16,7 @@ Javascript Hacks for Blackboard (a.k.a JS Hacks) is a building block which allow
 * [[Gradebook Column Name Protector|Gradebook-Column-Name-Protector]]
 * [[Hide content collection for students|Hide-content-collection-for-students]]
 * [[HTML5 Uploader|HTML5-Uploader]]
-* [[Permalink|Permalink]]
-* [[Retake Test|Retake-Test]]
 * [[Strip DIVs from discussion posts|Strip-DIVs-from-discussion-posts]]
-* [[Warn MSO (Microsoft Office)|Warn-MSO]]
 
 # Package Development
 * [[Injected Content|Injected-Content]]
