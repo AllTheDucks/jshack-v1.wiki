@@ -1,5 +1,3 @@
-# Uploading a Hack Package
-
 Open the building blocks section of the System Admin tab:
 ![](https://github.com/AllTheDucks/jshack-v1/blob/master/doc/img/uploading1.png)
 
