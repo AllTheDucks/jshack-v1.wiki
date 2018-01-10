@@ -6,6 +6,6 @@ Each package can have multiple restrictions which are combined using a logical '
 * [[URL|URL-Restriction]]
 * [[Request Parameter|Request-Parameter-Restriction]]
 * [[Course Availability|Course-Availability-Restriction]]
-* [[Course, Institution and System Roles|Course-Institution-and-System-Roles-Restriction]]
+* [[Course, Institution and System Roles|Course,-Institution-and-System-Roles-Restriction]]
 * [[Entitlement|Entitlement-Restriction]]
 * [[Advanced|Advanced-Restriction]]
