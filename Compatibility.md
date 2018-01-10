@@ -1,0 +1,1 @@
+JS Hack is understood to work with all current versions of Blackboard.
