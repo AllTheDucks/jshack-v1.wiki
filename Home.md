@@ -8,7 +8,7 @@ Javascript Hacks for Blackboard (a.k.a JS Hacks) is a building block which allow
 
 # Packages
 * [[Availability Notice|Availability-Notice]]
-* [[Availability Scroller|AvailabilityScroller]]
+* [[Availability Scroller|Availability-Scroller]]
 * [[Default Running Total Off|Default-Running-Total-Off]]
 * [[Disable Announcement Push|Disable-Announcement-Push]]
 * [[Display URL|Display-URL]]
